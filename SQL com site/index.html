@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Patrimônio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main>
+    <h1>Cadastro de Patrimônio</h1>
+
+    <section class="formulario">
+      <input id="nome" placeholder="Nome do patrimônio">
+      <input id="tipo" placeholder="Tipo">
+      <input id="valor" type="number" placeholder="Valor">
+      <input id="data_compra" type="date">
+
+      <button class="botao-cadastrar" onclick="cadastrarPatrimonio()">
+        Cadastrar
+      </button>
+    </section>
+
+    <h2>Patrimônios cadastrados</h2>
+
+    <button onclick="listarPatrimonios()">
+      Atualizar lista
+    </button>
+
+    <section class="area-lista">
+      <ul id="lista"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
